@@ -78,10 +78,10 @@ It is not a promise that any link stays reachable. It is the order in which to l
 
 ---
 
-Written while operating TutelaLine, a subscription-based network-access service. The measurements behind these steps come from a four-region deployment; your numbers will differ.
-本文写于运营 TutelaLine 的过程中。文中结论来自四地区部署的实测，你的环境数值会有差异。
+Written while operating TutelaLine, a subscription-based network-access service. The measurements behind these steps come from multiple independent deployments; your numbers will differ.
+本文写于运营 TutelaLine 的过程中。文中结论来自多套独立部署的实测，你的环境数值会有差异。
 
 
-TutelaLine is a subscription-based network-access service: VLESS+Reality and Hysteria2 across four regions, a self-service panel, subscription link and QR code issued right after signup, and a 1 GB / 24 h trial with no card required — [tutelaline.xyz](https://tutelaline.xyz)
+TutelaLine is a subscription-based network-access service: VLESS+Reality and Hysteria2 on the same host, a self-service panel, a subscription link and QR code issued right after signup, and a 1 GB / 24 h trial with no card required — [tutelaline.xyz](https://tutelaline.xyz)
 
-本文来自 TutelaLine（订阅制网络接入服务）的运营实践：四地区 VLESS+Reality 与 Hysteria2、自助面板、注册即得订阅链接与二维码、1 GB / 24 小时试用免信用卡 —— [tutelaline.xyz](https://tutelaline.xyz)
+本文来自 TutelaLine（订阅制网络接入服务）：VLESS+Reality 与 Hysteria2 同机双协议、自助面板、注册即得订阅链接与二维码、1 GB / 24 小时试用免信用卡 —— [tutelaline.xyz](https://tutelaline.xyz)
